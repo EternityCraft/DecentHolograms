@@ -6,7 +6,7 @@ plugins {
     alias(libs.plugins.shadow)
 }
 
-version = "2.10.3-ec26.4.1"
+version = "2.10.3-SNAPSHOT"
 description = "A lightweight yet very powerful hologram plugin with many features and configuration options."
 
 java {
@@ -15,7 +15,7 @@ java {
 
 def buildMetadata = {
     if (project.hasProperty("release")) {
-        return ""
+        return "+ec26.4.1"
     }
     try {
         def sha = providers.exec {
